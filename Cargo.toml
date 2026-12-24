@@ -26,3 +26,10 @@ http = "1.3"
 [profile.release]
 opt-level = "z"
 lto = true
+
+[package.metadata.deb]
+maintainer = "Ilya Bylich"
+depends = "ca-certificates"
+extended-description = ""
+maintainer-scripts = "debian/"
+systemd-units = { enable = true, start = false, restart-after-upgrade = true }
